@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(self.webpackChunkdigital_pid_handbook)?self.webpackChunkdigital_pid_handbook:self.webpackChunkdigital_pid_handbook=[]).push([[7089],{7089(a,e,i){i.d(e,{createArchitectureServices:()=>d.S});var d=i(5796);i(4954)}}]);

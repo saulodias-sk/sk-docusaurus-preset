@@ -13,6 +13,7 @@ const siteDefaults = {
   },
   themeConfig: {
     colorMode: { defaultMode: 'dark' },
+    prism: { additionalLanguages: ['csharp', 'bash', 'powershell', 'docker'] },
     navbar: {
       logo: { src: 'SafeKick-Collapsed.png', alt: 'SafeKick' },
     },
@@ -34,6 +35,7 @@ function createConfig({ markdown = {}, themeConfig = {}, staticDirectories = ['s
       ...themeConfig,
       colorMode: { ...siteDefaults.themeConfig.colorMode, ...themeConfig.colorMode },
       navbar: { ...siteDefaults.themeConfig.navbar, ...themeConfig.navbar },
+      prism: { ...siteDefaults.themeConfig.prism, ...themeConfig.prism },
     },
   }
 }
